@@ -9,3 +9,4 @@ repo: tile_viewer
 token: <gh person access token here>
 provider: github
 ```
+* while developing, the react and redux extensions are attempted to be loaded, you will need to install chromium and the appropriate extensions from the Chrome Web Store
