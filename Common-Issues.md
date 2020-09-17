@@ -2,3 +2,10 @@
 https://stackoverflow.com/a/56156015
 
 
+* when developing and running the application with `yarn start`, you will need a dev-app-update.yml file so that electron-builder auto update process doesn't throw an error. An example dev-app-update.yml is shown below:
+```
+owner: sscullen
+repo: tile_viewer
+token: <gh person access token here>
+provider: github
+```
