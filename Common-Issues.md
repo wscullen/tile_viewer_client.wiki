@@ -15,8 +15,8 @@ provider: github
   * cairo and pango on Ubuntu:
  
 ```
-Cairo sudo apt-get install libcairo2-dev
-Pango sudo apt-get install libpango1.0-dev
+sudo apt install libcairo2-dev
+sudo apt install libpango1.0-dev
 ```
 
   * libcairo from GTK2 on windows: https://github.com/Automattic/node-canvas/wiki/Installation%3A-Windows
