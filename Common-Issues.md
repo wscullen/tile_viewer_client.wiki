@@ -12,8 +12,11 @@ provider: github
 * while developing, the react and redux extensions are attempted to be loaded, you will need to install chromium and the appropriate extensions from the Chrome Web Store
 * node-canvas is missing pre-built packages on Windows, make sure to have lib-cairo and pango installed on both Windows and GTK, and that your node-gyp is working properly on windows
   * node-gyp setup on windows: https://github.com/nodejs/node-gyp#on-windows
-  * cairo and pango on Ubuntu: 
-```Cairo sudo apt-get install libcairo2-dev
+  * cairo and pango on Ubuntu:
+ 
+```
+Cairo sudo apt-get install libcairo2-dev
 Pango sudo apt-get install libpango1.0-dev
-```  
+```
+
   * libcairo from GTK2 on windows: https://github.com/Automattic/node-canvas/wiki/Installation%3A-Windows
