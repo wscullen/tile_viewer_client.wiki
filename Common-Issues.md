@@ -13,9 +13,10 @@ provider: github
 * node-canvas is missing pre-built packages on Windows, make sure to have lib-cairo and pango installed on both Windows and Linux, which is provided through GTK, and that your node-gyp is working properly on Windows
   * node-gyp setup on windows: https://github.com/nodejs/node-gyp#on-windows
   * libcairo from GTK2 on windows: https://github.com/Automattic/node-canvas/wiki/Installation%3A-Windows
-  * cairo and pango on Ubuntu:
+  * cairo, pango, turbojpeg on Ubuntu:
 ```
 sudo apt install libcairo2-dev
 sudo apt install libpango1.0-dev
+sudo apt install libjpeg-turbo8-dev
 ```
   
