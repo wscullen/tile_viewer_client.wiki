@@ -19,4 +19,4 @@ sudo apt install libcairo2-dev
 sudo apt install libpango1.0-dev
 sudo apt install libjpeg-turbo8-dev
 ```
-  
+  * a combo that worked on Windows 10, windows build tools 2019, node 14 LTS, set the node compile version with `npm config set msvs_version 2019 –global`
